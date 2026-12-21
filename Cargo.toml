@@ -42,7 +42,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 # Utilities
 chrono = { version = "0.4", features = ["serde"] }
 dirs = "7"
-walkdir = "2"
+walkdir = "3"
 dialoguer = "0.12"
 async-trait = "0.1"
 tokio-util = "0.7"
